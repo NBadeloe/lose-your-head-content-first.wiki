@@ -14,10 +14,13 @@ Op basis van de info die ik had ben ik een basic wireframe gaan maken. Hierbij h
 ## Datamodel
 Het datamodel was voor mij redelijk te doen omdat ik al ervaring heb met het maken van erd diagrammen. Daarom heb ik ervoor gekozen om 1 main hoofdstuk tabel te hebben die gelinkt is aan een sub hoofdstuk. allebei hebben text field omdat ze allebei tekst kunnen hebben.
 
-## cms
+## Cms
 De algemene structuur van hoofdstuk en sub-hoofdstuk komt vaak voor dus dat wordt zeker een repeatable type met bijv variaties om de website speels maar consistent te houden. De menu is ook repeatable omdat het vast staat en de info ook vast staat. 
 
 single type items voor deze website zijn de homepage en de about us page/header omdat deze info maar een keer voor komt en zich niet herhaald.
+
+## Algemene document outline
+de document outline voor de info pagina's was best wel vanzelf sprekend.
 
 ![data model, cms en document outline](https://github.com/NBadeloe/lose-your-head-content-first/blob/main/IMG-20220930-WA0007.jpg)
 
